@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="utf-8"?>
 <style xmlns="http://purl.org/net/xbiblio/csl" class="in-text" version="1.0" demote-non-dropping-particle="sort-only" page-range-format="expanded">
   <info>
-    <title>Zeitschrift für Rechtssoziologie</title>
-    <title-short>ZfRSoz</title-short>
+    <title>Zeitschrift für Rechtssoziologie / The German Journal of Law and Society</title>
+    <title-short>ZfRSoz/GJLS</title-short>
     <id>https://cboulanger.github.io/csl-skills/styles/zfrsoz-gjls</id>
     <link href="https://cboulanger.github.io/csl-skills/styles/zfrsoz-gjls" rel="self"/>
     <author>
