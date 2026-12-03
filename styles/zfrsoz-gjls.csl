@@ -3,8 +3,8 @@
   <info>
     <title>Zeitschrift für Rechtssoziologie</title>
     <title-short>ZfRSoz</title-short>
-    <id>https://cboulanger.github.io/csl-skills/styles/zeitschrift-fur-rechtssoziologie</id>
-    <link href="https://cboulanger.github.io/csl-skills/styles/zeitschrift-fur-rechtssoziologie" rel="self"/>
+    <id>https://cboulanger.github.io/csl-skills/styles/zfrsoz-gjls</id>
+    <link href="https://cboulanger.github.io/csl-skills/styles/zfrsoz-gjls" rel="self"/>
     <author>
       <name>Christian Boulanger</name>
     </author>
@@ -12,7 +12,7 @@
     <category field="law"/>
     <category field="sociology"/>
     <summary>Harvard author-date style of the Zeitschrift für Rechtssoziologie / The German Journal of Law and Society (De Gruyter), following the journal's style guide. The style has no fixed language: it renders German terms (Hrsg., S., Aufl., Zugriff am) or English terms (eds., pp., ed., Last accessed) depending on the language selected in Zotero. Created with the csl-style skill by a coding agent.</summary>
-    <updated>2026-12-03T20:35:48+00:00</updated>
+    <updated>2026-12-03T20:40:46+00:00</updated>
     <rights license="http://creativecommons.org/licenses/by-sa/3.0/">This work is licensed under a Creative Commons Attribution-ShareAlike 3.0 License</rights>
   </info>
   <locale xml:lang="de">
