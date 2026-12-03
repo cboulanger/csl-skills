@@ -1,0 +1,12 @@
+[
+  {"items":[{"id":"bowles-gintis-1990","locator":"15-16","label":"page"}]},
+  {"items":[{"id":"drau-klick-2024","locator":"139","label":"page"}]},
+  {"items":[{"id":"akbar-2023"}]},
+  {"items":[{"id":"juerschik-2024"}]},
+  {"items":[{"id":"may-2004","locator":"10-18","label":"page","prefix":"cf. "}]},
+  {"items":[{"id":"goldstein-2001"},{"id":"slaughter-2004","locator":"12","label":"page"}]},
+  {"items":[{"id":"bollier-2020"},{"id":"bollier-2021"}]},
+  {"items":[{"id":"ehrlich-1967","locator":"3","label":"chapter"}]},
+  {"items":[{"id":"nam-nd"}]},
+  {"items":[{"id":"bermann-2000"}]}
+]

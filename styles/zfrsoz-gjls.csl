@@ -1,0 +1,283 @@
+<?xml version="1.0" encoding="utf-8"?>
+<style xmlns="http://purl.org/net/xbiblio/csl" class="in-text" version="1.0" demote-non-dropping-particle="sort-only" page-range-format="expanded">
+  <info>
+    <title>Zeitschrift für Rechtssoziologie / The German Journal of Law and Society</title>
+    <title-short>ZfRSoz/GJLS</title-short>
+    <id>https://cboulanger.github.io/csl-skills/styles/zfrsoz-gjls</id>
+    <link href="https://cboulanger.github.io/csl-skills/styles/zfrsoz-gjls" rel="self"/>
+    <author>
+      <name>Christian Boulanger</name>
+    </author>
+    <category citation-format="author-date"/>
+    <category field="law"/>
+    <category field="sociology"/>
+    <summary>Harvard author-date style of the Zeitschrift für Rechtssoziologie / The German Journal of Law and Society (De Gruyter), following the journal's style guide. The style has no fixed language: it renders German terms (Hrsg., S., Aufl., Zugriff am) or English terms (eds., pp., ed., Last accessed) depending on the language selected in Zotero. Created with the csl-style skill by a coding agent.</summary>
+    <updated>2026-12-03T20:40:46+00:00</updated>
+    <rights license="http://creativecommons.org/licenses/by-sa/3.0/">This work is licensed under a Creative Commons Attribution-ShareAlike 3.0 License</rights>
+  </info>
+  <locale xml:lang="de">
+    <terms>
+      <term name="et-al">et al.</term>
+      <term name="accessed">Zugriff am</term>
+      <term name="editor" form="short">
+        <single>Hrsg.</single>
+        <multiple>Hrsg.</multiple>
+      </term>
+    </terms>
+  </locale>
+  <locale xml:lang="en">
+    <terms>
+      <term name="accessed">Last accessed</term>
+    </terms>
+  </locale>
+  <!-- ── Names ─────────────────────────────────────────────────────────── -->
+  <!-- Bibliography: all names inverted, joined with "&": "Bowles, Samuel & Gintis, Herbert" -->
+  <macro name="author">
+    <names variable="author">
+      <name name-as-sort-order="all" and="symbol" sort-separator=", " delimiter=", " delimiter-precedes-last="never"/>
+      <label form="short" prefix=" (" suffix=")"/>
+      <substitute>
+        <names variable="editor"/>
+        <names variable="translator"/>
+        <text macro="title"/>
+      </substitute>
+    </names>
+  </macro>
+  <!-- In-text: "Drau & Klick", "Jürschik et al." -->
+  <macro name="author-short">
+    <names variable="author">
+      <name form="short" and="symbol" delimiter=", " delimiter-precedes-last="never"/>
+      <substitute>
+        <names variable="editor"/>
+        <names variable="translator"/>
+        <text macro="title-short"/>
+      </substitute>
+    </names>
+  </macro>
+  <!-- Editors of the containing volume: "E. Meehan & S. L. Sevenhuijsen (eds.)" -->
+  <macro name="container-editor">
+    <names variable="editor">
+      <name and="symbol" initialize-with=". " delimiter=", " delimiter-precedes-last="never"/>
+      <label form="short" prefix=" (" suffix=")"/>
+    </names>
+  </macro>
+  <!-- Editors/translators of a monograph: ", edited by M. Rehbinder" -->
+  <macro name="secondary-contributors">
+    <group delimiter=", ">
+      <names variable="editor">
+        <label form="verb" suffix=" "/>
+        <name and="symbol" initialize-with=". " delimiter=", " delimiter-precedes-last="never"/>
+      </names>
+      <names variable="translator">
+        <label form="verb" suffix=" "/>
+        <name and="symbol" initialize-with=". " delimiter=", " delimiter-precedes-last="never"/>
+      </names>
+    </group>
+  </macro>
+  <!-- ── Titles ────────────────────────────────────────────────────────── -->
+  <macro name="title">
+    <choose>
+      <if type="article-journal article-magazine article-newspaper chapter paper-conference entry-encyclopedia entry-dictionary webpage post post-weblog speech broadcast interview" match="any">
+        <text variable="title"/>
+      </if>
+      <else>
+        <text variable="title" font-style="italic"/>
+      </else>
+    </choose>
+  </macro>
+  <macro name="title-short">
+    <choose>
+      <if type="article-journal article-magazine article-newspaper chapter paper-conference entry-encyclopedia entry-dictionary webpage post post-weblog speech broadcast interview" match="any">
+        <text variable="title" form="short" quotes="true"/>
+      </if>
+      <else>
+        <text variable="title" form="short" font-style="italic"/>
+      </else>
+    </choose>
+  </macro>
+  <!-- ── Dates ─────────────────────────────────────────────────────────── -->
+  <!-- "2013 [1893]"; "n.d." / "o. J." without date -->
+  <macro name="year-date">
+    <choose>
+      <if variable="issued">
+        <group delimiter=" ">
+          <date variable="issued">
+            <date-part name="year"/>
+          </date>
+          <date variable="original-date" prefix="[" suffix="]">
+            <date-part name="year"/>
+          </date>
+        </group>
+      </if>
+      <else>
+        <text term="no date" form="short"/>
+      </else>
+    </choose>
+  </macro>
+  <macro name="date-numeric">
+    <date variable="accessed">
+      <date-part name="day" form="numeric-leading-zeros" suffix="."/>
+      <date-part name="month" form="numeric-leading-zeros" suffix="."/>
+      <date-part name="year"/>
+    </date>
+  </macro>
+  <macro name="issued-full">
+    <date variable="issued">
+      <date-part name="day" form="numeric-leading-zeros" suffix="."/>
+      <date-part name="month" form="numeric-leading-zeros" suffix="."/>
+      <date-part name="year"/>
+    </date>
+  </macro>
+  <!-- ── Publication details ───────────────────────────────────────────── -->
+  <macro name="edition">
+    <choose>
+      <if is-numeric="edition">
+        <group delimiter=" ">
+          <number variable="edition" form="ordinal"/>
+          <text term="edition" form="short"/>
+        </group>
+      </if>
+      <else>
+        <text variable="edition"/>
+      </else>
+    </choose>
+  </macro>
+  <macro name="publisher">
+    <group delimiter=": ">
+      <text variable="publisher-place"/>
+      <text variable="publisher"/>
+    </group>
+  </macro>
+  <!-- "3rd ed., Berlin: Duncker and Humblot" -->
+  <macro name="edition-publisher">
+    <group delimiter=", ">
+      <text macro="edition"/>
+      <text macro="publisher"/>
+    </group>
+  </macro>
+  <!-- Series: "Black Books", "Jahrbuch … 21" -->
+  <macro name="collection">
+    <group delimiter=" ">
+      <text variable="collection-title"/>
+      <text variable="collection-number"/>
+    </group>
+  </macro>
+  <!-- DOI, or URL with "[Last accessed 02.01.2023]" / "[Zugriff am 26.06.2026]" -->
+  <macro name="access">
+    <choose>
+      <if variable="DOI">
+        <text variable="DOI" prefix="https://doi.org/"/>
+      </if>
+      <else-if type="webpage post post-weblog document dataset software broadcast" match="any">
+        <group delimiter=" ">
+          <text variable="URL"/>
+          <group delimiter=" " prefix="[" suffix="]">
+            <text term="accessed" text-case="capitalize-first"/>
+            <text macro="date-numeric"/>
+          </group>
+        </group>
+      </else-if>
+    </choose>
+  </macro>
+  <!-- ── Citation ──────────────────────────────────────────────────────── -->
+  <!-- "(Teubner 1998: 15–16)", "(Drau & Klick 2024: 139)", "(Jürschik et al. 2024)" -->
+  <citation et-al-min="3" et-al-use-first="1" disambiguate-add-year-suffix="true" collapse="year">
+    <layout prefix="(" suffix=")" delimiter="; ">
+      <group delimiter=": ">
+        <group delimiter=" ">
+          <text macro="author-short"/>
+          <text macro="year-date"/>
+        </group>
+        <choose>
+          <if locator="page">
+            <text variable="locator"/>
+          </if>
+          <else>
+            <group delimiter=" ">
+              <label variable="locator" form="short"/>
+              <text variable="locator"/>
+            </group>
+          </else>
+        </choose>
+      </group>
+    </layout>
+  </citation>
+  <!-- ── Bibliography ──────────────────────────────────────────────────── -->
+  <bibliography hanging-indent="true" entry-spacing="0">
+    <sort>
+      <key macro="author"/>
+      <key macro="year-date"/>
+      <key variable="title"/>
+    </sort>
+    <layout suffix=".">
+      <group delimiter=" ">
+        <text macro="author"/>
+        <text macro="year-date" prefix="(" suffix=")"/>
+      </group>
+      <group delimiter=". " prefix=" ">
+        <choose>
+          <!-- May, Christopher (2004) Title. Third World Quarterly 25: 821–837. -->
+          <if type="article-journal article-magazine article-newspaper" match="any">
+            <text macro="title"/>
+            <group delimiter=": ">
+              <group delimiter=" ">
+                <text variable="container-title" font-style="italic"/>
+                <text variable="volume"/>
+              </group>
+              <text variable="page"/>
+            </group>
+          </if>
+          <!-- Sevenhuijsen, Selma L. (1991) Title, pp. 88–103 in E. Meehan & S. L. Sevenhuijsen (eds.), Book. London: Sage. -->
+          <else-if type="chapter paper-conference entry-encyclopedia entry-dictionary" match="any">
+            <group delimiter=", ">
+              <text macro="title"/>
+              <group delimiter=" ">
+                <group delimiter=" ">
+                  <label variable="page" form="short"/>
+                  <text variable="page"/>
+                </group>
+                <text term="in"/>
+                <group delimiter=", ">
+                  <text macro="container-editor"/>
+                  <text variable="container-title" font-style="italic"/>
+                </group>
+              </group>
+            </group>
+            <text macro="collection"/>
+            <text macro="edition-publisher"/>
+          </else-if>
+          <!-- Websites: BBC (2023) Happy Valley. https://… [Last accessed 02.01.2023]. -->
+          <else-if type="webpage post post-weblog" match="any">
+            <text macro="title"/>
+            <text variable="container-title"/>
+          </else-if>
+          <!-- Talks: Title. Presentation, Conference, Place, 20.10.2016. -->
+          <else-if type="speech">
+            <text macro="title"/>
+            <group delimiter=", ">
+              <text variable="genre"/>
+              <text variable="event-title"/>
+              <text variable="event-place"/>
+              <text macro="issued-full"/>
+            </group>
+          </else-if>
+          <!-- Monographs, edited volumes, reports, theses, other:
+               Ehrlich, Eugen (1967 [1913]) Title, edited by M. Rehbinder. 3rd ed., Berlin: Duncker and Humblot. -->
+          <else>
+            <group delimiter=", ">
+              <text macro="title"/>
+              <text macro="secondary-contributors"/>
+            </group>
+            <group delimiter=" ">
+              <text variable="genre"/>
+              <text variable="number"/>
+            </group>
+            <text macro="collection"/>
+            <text macro="edition-publisher"/>
+          </else>
+        </choose>
+        <text macro="access"/>
+      </group>
+    </layout>
+  </bibliography>
+</style>

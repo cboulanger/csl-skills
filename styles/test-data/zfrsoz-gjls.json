@@ -1,0 +1,769 @@
+[
+  {
+    "id": "may-2004",
+    "type": "article-journal",
+    "author": [
+      {
+        "family": "May",
+        "given": "Christopher"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2004
+        ]
+      ]
+    },
+    "title": "Capacity building and the (re)production of intellectual property rights",
+    "container-title": "Third World Quarterly",
+    "volume": "25",
+    "issue": "5",
+    "page": "821-837"
+  },
+  {
+    "id": "bowles-gintis-1990",
+    "type": "article-journal",
+    "author": [
+      {
+        "family": "Bowles",
+        "given": "Samuel"
+      },
+      {
+        "family": "Gintis",
+        "given": "Herbert"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          1990
+        ]
+      ]
+    },
+    "title": "Democratic Demands and Radical Rights",
+    "container-title": "Socialist Review",
+    "volume": "20",
+    "page": "57-72"
+  },
+  {
+    "id": "ehrlich-1967",
+    "type": "book",
+    "author": [
+      {
+        "family": "Ehrlich",
+        "given": "Eugen"
+      }
+    ],
+    "editor": [
+      {
+        "family": "Rehbinder",
+        "given": "Manfred"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          1967
+        ]
+      ]
+    },
+    "original-date": {
+      "date-parts": [
+        [
+          1913
+        ]
+      ]
+    },
+    "title": "Grundlegung der Soziologie des Rechts",
+    "edition": "3",
+    "publisher": "Duncker and Humblot",
+    "publisher-place": "Berlin"
+  },
+  {
+    "id": "durkheim-2013",
+    "type": "book",
+    "author": [
+      {
+        "family": "Durkheim",
+        "given": "Émile"
+      }
+    ],
+    "translator": [
+      {
+        "family": "Halls",
+        "given": "W. D."
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2013
+        ]
+      ]
+    },
+    "original-date": {
+      "date-parts": [
+        [
+          1893
+        ]
+      ]
+    },
+    "title": "The Division of Labour in Society",
+    "edition": "2",
+    "publisher": "Palgrave Macmillan",
+    "publisher-place": "Basingstoke"
+  },
+  {
+    "id": "goldstein-2001",
+    "type": "book",
+    "author": [
+      {
+        "family": "Goldstein",
+        "given": "Judith L."
+      },
+      {
+        "family": "Kahler",
+        "given": "Miles"
+      },
+      {
+        "family": "Keohane",
+        "given": "Robert"
+      },
+      {
+        "family": "Slaughter",
+        "given": "Anne-Marie"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2001
+        ]
+      ]
+    },
+    "title": "Legalization and World Politics",
+    "publisher": "MIT Press",
+    "publisher-place": "Cambridge, Mass."
+  },
+  {
+    "id": "rafter-2006",
+    "type": "book",
+    "author": [
+      {
+        "family": "Rafter",
+        "given": "Nicole"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2006
+        ]
+      ]
+    },
+    "title": "Shots in the Mirror. Crime Films and Society",
+    "edition": "2",
+    "publisher": "Oxford University Press",
+    "publisher-place": "Oxford"
+  },
+  {
+    "id": "slaughter-2004",
+    "type": "book",
+    "author": [
+      {
+        "family": "Slaughter",
+        "given": "Anne-Marie"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2004
+        ]
+      ]
+    },
+    "title": "A New World Order",
+    "publisher": "Princeton University Press",
+    "publisher-place": "Princeton"
+  },
+  {
+    "id": "bermann-2000",
+    "type": "book",
+    "editor": [
+      {
+        "family": "Bermann",
+        "given": "George A."
+      },
+      {
+        "family": "Herdegen",
+        "given": "Matthias"
+      },
+      {
+        "family": "Lindseth",
+        "given": "Peter L."
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2000
+        ]
+      ]
+    },
+    "title": "Transatlantic Regulatory Co-operation: Legal Problems and Political Prospects",
+    "publisher": "Oxford University Press",
+    "publisher-place": "Oxford"
+  },
+  {
+    "id": "sevenhuijsen-1991",
+    "type": "chapter",
+    "author": [
+      {
+        "family": "Sevenhuijsen",
+        "given": "Selma L."
+      }
+    ],
+    "editor": [
+      {
+        "family": "Meehan",
+        "given": "Elizabeth"
+      },
+      {
+        "family": "Sevenhuijsen",
+        "given": "Selma L."
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          1991
+        ]
+      ]
+    },
+    "title": "Justice, Moral Reasoning and the Politics of Child Custody",
+    "container-title": "Equality Principles and Gender Politics",
+    "page": "88-103",
+    "publisher": "Sage",
+    "publisher-place": "London"
+  },
+  {
+    "id": "bbc-2023",
+    "type": "webpage",
+    "author": [
+      {
+        "literal": "BBC"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2023
+        ]
+      ]
+    },
+    "title": "Happy Valley",
+    "URL": "https://www.imdb.com/title/tt3428912",
+    "accessed": {
+      "date-parts": [
+        [
+          2023,
+          1,
+          2
+        ]
+      ]
+    }
+  },
+  {
+    "id": "nam-nd",
+    "type": "webpage",
+    "author": [
+      {
+        "literal": "National Army Museum"
+      }
+    ],
+    "title": "‘Paddy’ Mayne: An Irish Lion",
+    "URL": "https://nam.ac.uk/explore/paddy-mayne",
+    "accessed": {
+      "date-parts": [
+        [
+          2023,
+          1,
+          1
+        ]
+      ]
+    }
+  },
+  {
+    "id": "oxford-2020",
+    "type": "webpage",
+    "author": [
+      {
+        "literal": "University of Oxford"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2020
+        ]
+      ]
+    },
+    "title": "Reza Banakar (1959-2020)",
+    "URL": "https://web.archive.org/web/20240223155920/https://www.law.ox.ac.uk/news/2020-09-01-reza-banakar/"
+  },
+  {
+    "id": "akbar-2023",
+    "type": "article-journal",
+    "author": [
+      {
+        "family": "Akbar",
+        "given": "Amna A."
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2023
+        ]
+      ]
+    },
+    "title": "Non-Reformist Reforms and Struggles over Life, Death, and Democracy",
+    "container-title": "Yale Law Journal",
+    "volume": "132",
+    "page": "2497-2577"
+  },
+  {
+    "id": "drau-klick-2024",
+    "type": "book",
+    "author": [
+      {
+        "family": "Drau",
+        "given": "Indigo"
+      },
+      {
+        "family": "Klick",
+        "given": "Jonna"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2024
+        ]
+      ]
+    },
+    "title": "Alles für alle: Revolution als Commonisierung",
+    "collection-title": "Black Books",
+    "publisher": "Schmetterling Verlag",
+    "publisher-place": "Stuttgart"
+  },
+  {
+    "id": "juerschik-2024",
+    "type": "article-journal",
+    "author": [
+      {
+        "family": "Jürschik",
+        "given": "Ulrike"
+      },
+      {
+        "family": "Gieseler",
+        "given": "Helya"
+      },
+      {
+        "family": "Schlegelmilch",
+        "given": "Johanna"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2024
+        ]
+      ]
+    },
+    "title": "Transformatives Recht? Beiträge von Recht in sozialökologischen Transformationen",
+    "container-title": "Kritische Justiz",
+    "volume": "57",
+    "issue": "3",
+    "page": "321-333",
+    "DOI": "10.5771/0023-4834-2024-3-321"
+  },
+  {
+    "id": "barthel-fraeser-2025",
+    "type": "chapter",
+    "author": [
+      {
+        "family": "Barthel",
+        "given": "Bettina"
+      },
+      {
+        "family": "Fraeser",
+        "given": "Nina"
+      }
+    ],
+    "editor": [
+      {
+        "literal": "Forschungsgruppe „Recht – Geschlecht – Kollektivität“"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2025
+        ]
+      ]
+    },
+    "title": "Umschreiben oder durchfrickeln?",
+    "container-title": "Recht umkämpft",
+    "page": "286-307",
+    "publisher": "Verlag Barbara Budrich",
+    "DOI": "10.3224/84743101.17"
+  },
+  {
+    "id": "bollier-2020",
+    "type": "chapter",
+    "author": [
+      {
+        "family": "Bollier",
+        "given": "David"
+      }
+    ],
+    "editor": [
+      {
+        "family": "Grear",
+        "given": "Anna"
+      },
+      {
+        "family": "Bollier",
+        "given": "David"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2020
+        ]
+      ]
+    },
+    "title": "Hacking the Law to Open Up Zones for Commoning",
+    "container-title": "The Great Awakening: New Modes of Life amidst Capitalist Ruins",
+    "page": "223-246",
+    "publisher": "Punctum Books",
+    "publisher-place": "Santa Barbara"
+  },
+  {
+    "id": "bollier-2021",
+    "type": "book",
+    "author": [
+      {
+        "family": "Bollier",
+        "given": "David"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2021
+        ]
+      ]
+    },
+    "title": "The Commoners Catalog for Changemaking. Tools for the Transition Ahead",
+    "publisher-place": "Massachusetts"
+  },
+  {
+    "id": "blome-drees-2024",
+    "type": "book",
+    "author": [
+      {
+        "family": "Blome-Drees",
+        "given": "Johannes"
+      },
+      {
+        "family": "Degens",
+        "given": "Philipp"
+      },
+      {
+        "family": "Flieger",
+        "given": "Burghard"
+      },
+      {
+        "family": "Franke",
+        "given": "Greta"
+      },
+      {
+        "family": "Lapschieß",
+        "given": "Lukas"
+      },
+      {
+        "family": "Lautermann",
+        "given": "Christian"
+      },
+      {
+        "family": "Moldenhauer",
+        "given": "Joschka"
+      },
+      {
+        "family": "Pentzien",
+        "given": "Jonas"
+      },
+      {
+        "family": "Young",
+        "given": "Carla"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2024
+        ]
+      ]
+    },
+    "title": "Kooperatives Wirtschaften in der Zivilgesellschaft: Gemeinwohlorientiert, tragfähig und transformativ",
+    "publisher": "Campus Verlag",
+    "publisher-place": "Frankfurt/New York"
+  },
+  {
+    "id": "degens-2018",
+    "type": "book",
+    "author": [
+      {
+        "family": "Degens",
+        "given": "Philipp"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2018
+        ]
+      ]
+    },
+    "title": "Geld als Gabe. Zur sozialen Bedeutung lokaler Geldformen",
+    "publisher": "transcript",
+    "publisher-place": "Bielefeld"
+  },
+  {
+    "id": "degens-2023",
+    "type": "article-journal",
+    "author": [
+      {
+        "family": "Degens",
+        "given": "Philipp"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2023
+        ]
+      ]
+    },
+    "title": "Solidarische Landwirtschaft als konviviale Ökonomie",
+    "container-title": "Zeitschrift für Kultur- und Kollektivwissenschaft",
+    "volume": "9",
+    "issue": "2",
+    "page": "51-80",
+    "DOI": "10.14361/zkkw-2023-090204"
+  },
+  {
+    "id": "gibson-graham-1993",
+    "type": "article-journal",
+    "author": [
+      {
+        "family": "Gibson-Graham",
+        "given": "J. K."
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          1993
+        ]
+      ]
+    },
+    "title": "Waiting for the Revolution, or How to Smash Capitalism while Working at Home in Your Spare Time",
+    "container-title": "Rethinking Marxism",
+    "volume": "6",
+    "page": "10-24",
+    "DOI": "10.1080/08935699308658052"
+  },
+  {
+    "id": "hart-2010",
+    "type": "book",
+    "editor": [
+      {
+        "family": "Hart",
+        "given": "Keith"
+      },
+      {
+        "family": "Laville",
+        "given": "Jean-Louis"
+      },
+      {
+        "family": "Cattani",
+        "given": "Antonio David"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2010
+        ]
+      ]
+    },
+    "title": "The human economy: a citizen’s guide",
+    "publisher": "Polity",
+    "publisher-place": "Cambridge"
+  },
+  {
+    "id": "neuling-1987",
+    "type": "book",
+    "author": [
+      {
+        "family": "Neuling",
+        "given": "Matthias"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          1987
+        ]
+      ]
+    },
+    "title": "Auf fremden Pfaden. Ein Leitfaden der Rechtsformen für selbstverwaltete Betriebe und Projekte",
+    "edition": "2",
+    "publisher": "Stattbuch-Verlag",
+    "publisher-place": "Berlin"
+  },
+  {
+    "id": "schubel-2024",
+    "type": "chapter",
+    "author": [
+      {
+        "family": "Schubel",
+        "given": "Katja"
+      }
+    ],
+    "editor": [
+      {
+        "family": "Sturn",
+        "given": "Richard"
+      },
+      {
+        "family": "Klüh",
+        "given": "Ulrich"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2024
+        ]
+      ]
+    },
+    "title": "Demokratisierung städtischen Raums: Ein Recht für Urban Commons",
+    "container-title": "Commons-Ökonomie. Nachhaltig, resilient, effizient?",
+    "collection-title": "Jahrbuch Normative und institutionelle Grundfragen der Ökonomik",
+    "collection-number": "21",
+    "page": "263-284",
+    "publisher": "Metropolis",
+    "publisher-place": "Marburg"
+  },
+  {
+    "id": "bundesregierung-2023",
+    "type": "report",
+    "author": [
+      {
+        "literal": "Bundesregierung"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2023,
+          11,
+          9
+        ]
+      ]
+    },
+    "title": "Agrarpolitischer Bericht 2023",
+    "genre": "Drucksache",
+    "number": "20/9100",
+    "publisher": "Deutscher Bundestag"
+  },
+  {
+    "id": "kulturland-2025",
+    "type": "webpage",
+    "author": [
+      {
+        "literal": "Kulturland eG"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2025
+        ]
+      ]
+    },
+    "title": "Rundbrief Nr. 44, Herbst 2025",
+    "URL": "https://www.kulturland.de/document/download/82/8f1dbb22-a46b-4403-9e6a-f6c6338cc621/306",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          6,
+          26
+        ]
+      ]
+    }
+  },
+  {
+    "id": "gutwirth-stengers-2016",
+    "type": "speech",
+    "author": [
+      {
+        "family": "Gutwirth",
+        "given": "Serge"
+      },
+      {
+        "family": "Stengers",
+        "given": "Isabelle"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2016,
+          10,
+          20
+        ]
+      ]
+    },
+    "title": "The Law and the Commons",
+    "genre": "Presentation",
+    "event-title": "Third Global Thematic IASC Conference „When commons meet law and public policy“",
+    "event-place": "SciencesPo Paris"
+  },
+  {
+    "id": "heintz-2018",
+    "type": "document",
+    "author": [
+      {
+        "family": "Heintz",
+        "given": "Veikko"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2018
+        ]
+      ]
+    },
+    "title": "Betriebsgründung, Rechtsformen und Organisationsstrukturen in der Solidarischen Landwirtschaft",
+    "publisher-place": "Hamm"
+  }
+]
