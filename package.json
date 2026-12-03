@@ -1,0 +1,20 @@
+{
+  "name": "csl-skills",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Claude Code plugin marketplace for creating CSL citation styles for Zotero, plus an archive of the styles made with it.",
+  "license": "MIT",
+  "scripts": {
+    "build:scripts": "node tools/build-scripts.mjs",
+    "validate": "node plugins/csl/skills/csl-style/scripts/validate.cjs styles/*.csl plugins/csl/skills/csl-style/assets/templates/*.csl",
+    "render": "node plugins/csl/skills/csl-style/scripts/render.cjs",
+    "build:site": "node tools/build-site.mjs",
+    "test": "node tools/test.mjs"
+  },
+  "devDependencies": {
+    "citeproc": "^2.4.63",
+    "esbuild": "^0.25.0",
+    "salve-annos": "^1.2.5",
+    "saxes": "^6.0.0"
+  }
+}

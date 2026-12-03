@@ -1,0 +1,1023 @@
+[
+	{
+		"id": "http://zotero.org/groups/2711275/items/Q54MJZHY",
+		"type": "article-journal",
+		"abstract": "nochmal zu lesen; Einordnung als Realist mgl.? Schweirig zu lesen\n\nWassermann-Connection; SPD; in gesammelte Schriften",
+		"container-title": "Neue Juristische Wochenschrift",
+		"journalAbbreviation": "NJW",
+		"page": "1273-1284",
+		"title": "Gesetzesrecht und Richterrecht",
+		"author": [
+			{
+				"family": "Arndt",
+				"given": "Adolf"
+			}
+		],
+		"issued": {
+			"date-parts": [
+				[
+					"1963"
+				]
+			]
+		}
+	},
+	{
+		"id": "http://zotero.org/groups/2711275/items/VCCDGMNS",
+		"type": "article-journal",
+		"container-title": "Juristische Rundschau",
+		"DOI": "10.1515/juru.1926.1926.11.485",
+		"ISSN": "1612-7064",
+		"issue": "11",
+		"journalAbbreviation": "JR",
+		"language": "de",
+		"page": "485-489",
+		"publisher": "De Gruyter",
+		"section": "Juristische Rundschau",
+		"source": "www-degruyter-com.ezproxy.lhlt.mpg.de",
+		"title": "Die Fürstenabfindung",
+		"URL": "https://www.degruyter.com/document/doi/10.1515/juru.1926.1926.11.485/html",
+		"volume": "2",
+		"author": [
+			{
+				"family": "Bredt",
+				"given": "Johann Victor"
+			}
+		],
+		"accessed": {
+			"date-parts": [
+				[
+					"2023",
+					1,
+					19
+				]
+			]
+		},
+		"issued": {
+			"date-parts": [
+				[
+					"1926"
+				]
+			]
+		}
+	},
+	{
+		"id": "http://zotero.org/groups/2711275/items/NH7QIYVA",
+		"type": "article-journal",
+		"container-title": "Zeitschrift für öffentliche und gemeinwirtschaftliche Unternehmen",
+		"ISSN": "0344-9777",
+		"issue": "2",
+		"journalAbbreviation": "ZögU",
+		"page": "141-158",
+		"publisher": "Nomos Verlagsgesellschaft mbH",
+		"source": "JSTOR",
+		"title": "Ansätze einer gemeinwirtschaftlichen Theorie öffentlicher Unternehmen in der Weimarer Republik",
+		"URL": "http://www.jstor.org/stable/20762613",
+		"volume": "3",
+		"author": [
+			{
+				"family": "Ambrosius",
+				"given": "Gerold"
+			}
+		],
+		"accessed": {
+			"date-parts": [
+				[
+					"2023",
+					1,
+					9
+				]
+			]
+		},
+		"issued": {
+			"date-parts": [
+				[
+					"1980"
+				]
+			]
+		}
+	},
+	{
+		"id": "http://zotero.org/groups/2711275/items/6Q8N6V58",
+		"type": "article-journal",
+		"container-title": "Archiv für die civilistische Praxis",
+		"ISSN": "0003-8997",
+		"issue": "1",
+		"journalAbbreviation": "AcP",
+		"page": "1-47",
+		"title": "Generalklausel und Richterrecht",
+		"volume": "201",
+		"author": [
+			{
+				"family": "Ohly",
+				"given": "Ansgar"
+			}
+		],
+		"issued": {
+			"date-parts": [
+				[
+					"2001"
+				]
+			]
+		}
+	},
+	{
+		"id": "http://zotero.org/groups/2711275/items/NNL3BW8U",
+		"type": "chapter",
+		"abstract": "",
+		"container-title": "Festschrift für Fritz von Hippel zum 70. Geburtstag",
+		"note": "container-title-short: FS Hippel",
+		"page": "95-130",
+		"publisher-place": "Tübingen",
+		"title": "Richterrecht, Gerichtsgebrauch und Gewohnheitsrecht",
+		"author": [
+			{
+				"family": "Esser",
+				"given": "Josef"
+			}
+		],
+		"editor": [
+			{
+				"family": "Esser",
+				"given": "Josef"
+			},
+			{
+				"family": "Thieme",
+				"given": "Hans"
+			}
+		],
+		"issued": {
+			"date-parts": [
+				[
+					"1967"
+				]
+			]
+		}
+	},
+	{
+		"id": "http://zotero.org/groups/2711275/items/EFSIEU6J",
+		"type": "chapter",
+		"abstract": "Schröder (Diskussion zu Auer) sowie HRG Artikel nennt Liver den ersten, der Rechtserkenntnisquelle nennt --< das stimmt nicht, findet sich auch woanders\n\nS. 69 in den gesammten Schriften ist relevant",
+		"container-title": "Privatrechtliche Abhandlungen. Festgabe zum 70. Geburtstag des Verfassers am 21. August 1972",
+		"ISBN": "978-3-7272-9217-0",
+		"note": "container-title-short: FG Liver",
+		"page": "31-83",
+		"publisher": "Stämpfli",
+		"title": "Der Begriff der Rechtsquelle (1955)",
+		"author": [
+			{
+				"family": "Liver",
+				"given": "Peter"
+			}
+		],
+		"editor": [
+			{
+				"family": "Merz",
+				"given": "Hans"
+			}
+		],
+		"issued": {
+			"date-parts": [
+				[
+					"1972"
+				]
+			]
+		}
+	},
+	{
+		"id": "http://zotero.org/groups/2711275/items/6YEQN374",
+		"type": "book",
+		"edition": "2",
+		"publisher": "Mohr Siebeck",
+		"publisher-place": "Tübingen",
+		"title": "Festschrift für Fritz von Hippel zum 70. Geburtstag,",
+		"title-short": "FS Hippel",
+		"editor": [
+			{
+				"family": "Esser",
+				"given": "Josef"
+			},
+			{
+				"family": "Thieme",
+				"given": "Hans"
+			}
+		],
+		"issued": {
+			"date-parts": [
+				[
+					"1967"
+				]
+			]
+		}
+	},
+	{
+		"id": "http://zotero.org/groups/2711275/items/LWXF7J65",
+		"type": "chapter",
+		"call-number": "346.43",
+		"container-title": "Historisch-kritischer Kommentar zum BGB",
+		"ISBN": "978-3-16-147909-0",
+		"language": "ger",
+		"publisher": "Mohr Siebeck",
+		"publisher-place": "Tübingen",
+		"source": "BnF ISBN",
+		"title": "§ 138",
+		"volume": "1",
+		"editor": [
+			{
+				"family": "Schmoeckel",
+				"given": "Mathias"
+			},
+			{
+				"family": "Rückert",
+				"given": "Joachim"
+			},
+			{
+				"family": "Zimmermann",
+				"given": "Reinhard"
+			}
+		],
+		"author": [
+			{
+				"family": "Haferkamp",
+				"given": "Hans-Peter"
+			}
+		],
+		"issued": {
+			"date-parts": [
+				[
+					"2003"
+				]
+			]
+		}
+	},
+	{
+		"id": "http://zotero.org/groups/2711275/items/LVTSRXQI",
+		"type": "chapter",
+		"call-number": "KF273 .E38 1993",
+		"container-title": "Der Einfluß deutscher Emigranten auf die Rechtsentwicklung in den USA und in Deutschland. Vorträge und Referate des Bonner Symposions im September 1991",
+		"ISBN": "978-3-16-146080-7",
+		"page": "33–56",
+		"publisher": "J.C.B. Mohr (Paul Siebeck)",
+		"publisher-place": "Tübingen",
+		"source": "Library of Congress ISBN",
+		"title": "Otto Kirchheimer: Critic of the Administration of Justice",
+		"editor": [
+			{
+				"family": "Lutter",
+				"given": "Marcus"
+			},
+			{
+				"family": "Stiefel",
+				"given": "Ernst C."
+			},
+			{
+				"family": "Hoeflich",
+				"given": "Michael H."
+			}
+		],
+		"author": [
+			{
+				"family": "Arzt",
+				"given": "Donna E."
+			}
+		],
+		"issued": {
+			"date-parts": [
+				[
+					"1993"
+				]
+			]
+		}
+	},
+	{
+		"id": "http://zotero.org/groups/2711275/items/IFUJ53I4",
+		"type": "book",
+		"abstract": "Most people understand property as something that is owned, a means of creating individual wealth. But in \"Commodity and Propriety,\" the first full-length history of the meaning of property, Gregory Alexander uncovers in American legal writing a competing vision of property that has existed alongside the traditional conception. Property, Alexander argues, has also been understood as \"proprietary,\" a mechanism for creating and maintaining a properly ordered society. This view of property has even operated in periodsOCosuch as the second half of the nineteenth centuryOCowhen market forces seemed to dominate social and legal relationships. In demonstrating how the understanding of property as a private basis for the public good has competed with the better-known market-oriented conception, Alexander radically rewrites the history of property, with significant implications for current political debates and recent Supreme Court decisions.\"",
+		"ISBN": "978-0-226-01352-7",
+		"publisher": "University of Chicago Press",
+		"publisher-place": "Chicago",
+		"source": "ProQuest Ebook Central",
+		"title": "Commodity and Propriety: Competing Visions of Property in American Legal Thought, 1776-1970",
+		"title-short": "Commodity and Propriety",
+		"author": [
+			{
+				"family": "Alexander",
+				"given": "Gregory S."
+			}
+		],
+		"accessed": {
+			"date-parts": [
+				[
+					"2023",
+					2,
+					24
+				]
+			]
+		},
+		"issued": {
+			"date-parts": [
+				[
+					"1998"
+				]
+			]
+		}
+	},
+	{
+		"id": "http://zotero.org/groups/2711275/items/PSN5TLTD",
+		"type": "book",
+		"call-number": "KK5569 .S76 1988",
+		"ISBN": "978-3-406-37002-1",
+		"publisher": "Beck",
+		"publisher-place": "München",
+		"title": "Geschichte des öffentlichen Rechts in Deutschland: Weimar und so weiter 1914-1945",
+		"volume": "1",
+		"author": [
+			{
+				"family": "Stolleis",
+				"given": "Michael"
+			}
+		],
+		"issued": {
+			"date-parts": [
+				[
+					"1999"
+				]
+			]
+		}
+	},
+	{
+		"id": "http://zotero.org/groups/2711275/items/9YH8M9J4",
+		"type": "book",
+		"edition": "2. Auflage",
+		"ISBN": "978-3-406-70428-4",
+		"number-of-pages": "1 Online-Ressourcen",
+		"publisher": "C.H.Beck",
+		"publisher-place": "München",
+		"title": "Geschichte des öffentlichen Rechts in Deutschland: Reichspublizistik und Policeywissenschaft 1600-1800",
+		"title-short": "Geschichte des öffentlichen Rechts in Deutschland Bd. 1",
+		"URL": "https://doi.org/10.17104/9783406704284",
+		"volume": "1",
+		"author": [
+			{
+				"family": "Stolleis",
+				"given": "Michaeldatl"
+			}
+		],
+		"issued": {
+			"date-parts": [
+				[
+					"2017"
+				]
+			]
+		}
+	},
+	{
+		"id": "http://zotero.org/groups/2711275/items/JG387DNA",
+		"type": "chapter",
+		"abstract": "Zuerst erschienen: in Sitzungsbereichte der Wissenschaftlichen Gesellschaft an der Johann-Wolfgang-Goethe-Universität Frankfurt/Main, 6.3, Wiesbaden 1968",
+		"container-title": "Gesammelte Ausätze zu Rechtsgeschichte, Rechtsphilosphie und Zivilrecht: 1947-1975",
+		"note": "status: zuerst erschienen: in Sitzungsbereichte der Wissenschaftlichen Gesellschaft an der Johann-Wolfgang-Goethe-Universität Frankfurt/Main, 6.3, Wiesbaden 1968",
+		"publisher": "Vittorio Klostermann",
+		"publisher-place": "Frankfurt am Main",
+		"title": "Die ursprüngliche Einheit der europäischen Rechtswissenschaft",
+		"volume": "2",
+		"author": [
+			{
+				"family": "Coing",
+				"given": "Helmut"
+			}
+		],
+		"editor": [
+			{
+				"family": "Simon",
+				"given": "Dieter"
+			}
+		],
+		"issued": {
+			"date-parts": [
+				[
+					"1982"
+				]
+			]
+		}
+	},
+	{
+		"id": "http://zotero.org/groups/2711275/items/5YJ7UAQD",
+		"type": "book",
+		"call-number": "KF4695 .T5 2001",
+		"ISBN": "978-1-58477-122-7",
+		"number-of-pages": "662",
+		"publisher": "The Lawbook Exchange, Ltd.",
+		"publisher-place": "Union, N.J",
+		"source": "Library of Congress ISBN",
+		"title": "A Treatise on the Limitations of Police Power in the United States. Considered from both a Civil and Criminal Standpoint",
+		"title-short": "A Treatise on the Limitations of Police Power in the United States",
+		"author": [
+			{
+				"family": "Tiedeman",
+				"given": "Christopher G."
+			}
+		],
+		"issued": {
+			"date-parts": [
+				[
+					"2001"
+				]
+			]
+		},
+		"original-date": {
+			"date-parts": [
+				[
+					"1886"
+				]
+			]
+		}
+	},
+	{
+		"id": "http://zotero.org/groups/2711275/items/UNRF2EAU",
+		"type": "chapter",
+		"container-title": "J. v. Staudingers Kommentar zum Bürgerlichen Gesetzbuch und dem Einführungsgesetze.",
+		"title": "§ 138",
+		"editor": [
+			{
+				"family": "Brändl",
+				"given": "Franz"
+			},
+			{
+				"family": "Coing",
+				"given": "Helmut"
+			}
+		],
+		"author": [
+			{
+				"family": "Coing",
+				"given": "Helmut"
+			}
+		],
+		"issued": {
+			"date-parts": [
+				[
+					"1953"
+				]
+			]
+		}
+	},
+	{
+		"id": "http://zotero.org/groups/2711275/items/U2NYQRIL",
+		"type": "book",
+		"ISBN": "3-406-48960-5",
+		"number-of-volumes": "4",
+		"publisher": "Beck",
+		"publisher-place": "München",
+		"title": "Geschichte des öffentlichen Rechts in Deutschland. Weimarer Republik und Nationalsozialismus",
+		"volume": "3",
+		"author": [
+			{
+				"family": "Stolleis",
+				"given": "Michael"
+			}
+		],
+		"issued": {
+			"date-parts": [
+				[
+					"2002"
+				]
+			]
+		}
+	},
+	{
+		"id": "http://zotero.org/groups/2711275/items/IBLZA4KM",
+		"type": "article-journal",
+		"container-title": "Der Staat",
+		"ISSN": "0038-884X",
+		"issue": "3",
+		"page": "399-423",
+		"publisher": "Duncker & Humblot GmbH",
+		"source": "JSTOR",
+		"title": "Der Methodenstreit als politischer Generationenkonflikt. Ein Angebot zur Deutung der Weimarer Staatsrechtslehre",
+		"URL": ",",
+		"volume": "43",
+		"author": [
+			{
+				"family": "Möllers",
+				"given": "Christoph"
+			}
+		],
+		"accessed": {
+			"date-parts": [
+				[
+					"2023",
+					8,
+					22
+				]
+			]
+		},
+		"issued": {
+			"date-parts": [
+				[
+					"2004"
+				]
+			]
+		}
+	},
+	{
+		"id": "http://zotero.org/groups/2711275/items/EUMWU9UB",
+		"type": "article-journal",
+		"container-title": "Archiv des öffentlichen Rechts",
+		"journalAbbreviation": "AöR",
+		"language": "ger",
+		"page": "161–209",
+		"title": "Der Methoden- und Richtungsstreit. Zur Grundlagendiskussion der Weimarer Staatsrechtslehre",
+		"volume": "102",
+		"author": [
+			{
+				"family": "Friedrich",
+				"given": "Manfred"
+			}
+		],
+		"issued": {
+			"date-parts": [
+				[
+					"1977"
+				]
+			]
+		}
+	},
+	{
+		"id": "http://zotero.org/groups/2711275/items/WEBERDJZ1935",
+		"type": "article-journal",
+		"container-title": "Deutsche Juristen-Zeitung",
+		"journalAbbreviation": "DJZ",
+		"page": "659-665",
+		"note": "range-label: column",
+		"title": "Eigentum und öffentliche Verwaltung im neuen Reich",
+		"author": [
+			{
+				"family": "Weber",
+				"given": "Werner"
+			}
+		],
+		"issued": {
+			"date-parts": [
+				[
+					"1935"
+				]
+			]
+		}
+	},
+	{
+		"id": "http://zotero.org/groups/2711275/items/7DIXLW2G",
+		"type": "book",
+		"abstract": "Common Past Theorie: Aufgabe der RW",
+		"publisher-place": "Tübingen",
+		"title": "Die Lage der europäischen Rechtswissenschaft",
+		"author": [
+			{
+				"family": "Schmitt",
+				"given": "Carl"
+			}
+		],
+		"issued": {
+			"date-parts": [
+				[
+					"1950"
+				]
+			]
+		}
+	},
+	{
+		"id": "http://zotero.org/groups/2711275/items/TRIEPEL1929",
+		"type": "article-newspaper",
+		"container-title": "Der Tag",
+		"volume": "20. Jahrgang",
+		"issue": "Nr. 149, Ausgabe A",
+		"title": "Die Vermögensauseinandersetzung zwischen dem preußischen Staat und dem Königlichen Hause",
+		"author": [
+			{
+				"family": "Triepel",
+				"given": "Heinrich"
+			}
+		],
+		"issued": {
+			"date-parts": [
+				[
+					"1929",
+					7,
+					9
+				]
+			]
+		}
+	},
+	{
+		"id": "http://zotero.org/groups/2711275/items/MULTIAUTHOR2026",
+		"type": "book",
+		"publisher-place": "Kleinmachnow",
+		"title": "Beispielwerk mit vier Autor:innen",
+		"author": [
+			{
+				"family": "Nachname1",
+				"given": "Vorname1"
+			},
+			{
+				"family": "Nachname2",
+				"given": "Vorname2"
+			},
+			{
+				"family": "Nachname3",
+				"given": "Vorname3"
+			},
+			{
+				"family": "Nachname4",
+				"given": "Vorname4"
+			}
+		],
+		"issued": {
+			"date-parts": [
+				[
+					"2026"
+				]
+			]
+		}
+	},
+	{
+		"id": "http://zotero.org/groups/2711275/items/WOLFF1920",
+		"type": "chapter",
+		"container-title": "Welches Interesse hat die Allgemeinheit daran, daß bei der Auflösung der Fideikommisse in Preußen die Agnatenansprüche berücksichtigt werden? (Agnatenrecht und Bevorzugungsklausel)",
+		"container-title-short": "Agnatenrechte und Bevorzugungsklausel",
+		"publisher-place": "Berlin/Leipzig",
+		"title": "Rechtsgutachten über die Frage: Ob es geboten sei, bei der bevorstehenden Fideikommißauflösung die Agnatenrechte zu berücksichtigen, und in welcher Weise (Beilage)",
+		"title-short": "Rechtsgutachten",
+		"author": [
+			{
+				"family": "Wolff",
+				"given": "Martin"
+			}
+		],
+		"container-author": [
+			{
+				"family": "Friedmann",
+				"given": "Alfred"
+			}
+		],
+		"issued": {
+			"date-parts": [
+				[
+					"1920"
+				]
+			]
+		}
+	},
+	{
+		"id": "http://zotero.org/groups/2711275/items/SHAHSHAHANI2025",
+		"type": "article-journal",
+		"container-title": "Cornell Law Review",
+		"journalAbbreviation": "Cornell L. Rev.",
+		"page": "963-1024",
+		"title": "When Hard Cases Make Bad Law: A Theory of How Case Facts Affect Judge-Made Law",
+		"title-short": "When Hard Cases Make Bad Law",
+		"volume": "110",
+		"author": [
+			{
+				"family": "Shahshahani",
+				"given": "Sarath"
+			}
+		],
+		"issued": {
+			"date-parts": [
+				[
+					"2025"
+				]
+			]
+		}
+	},
+	{
+		"id": "http://zotero.org/groups/2711275/items/WOLFF1923",
+		"type": "chapter",
+		"container-title": "Festgabe der Berliner Juristischen Fakultät für Wilhelm Kahl zum Doktorjubiläum am 19. April 1923",
+		"container-title-short": "Festgabe Kahl",
+		"publisher-place": "Tübingen",
+		"title": "Reichsverfassung und Eigentum",
+		"title-short": "Reichsverfassung und Eigentum",
+		"page": "IV/1-IV/30",
+		"author": [
+			{
+				"family": "Wolff",
+				"given": "Martin"
+			}
+		],
+		"issued": {
+			"date-parts": [
+				[
+					"1923"
+				]
+			]
+		}
+	},
+	{
+		"id": "http://zotero.org/groups/2711275/items/LX7IKSKV",
+		"type": "book",
+		"edition": "1",
+		"publisher": "Duncker & Humblot",
+		"publisher-place": "Berlin",
+		"title": "Sachenrecht",
+		"author": [
+			{
+				"family": "Wolf",
+				"given": "Martin"
+			}
+		],
+		"issued": {
+			"date-parts": [
+				[
+					"1910"
+				]
+			]
+		}
+	},
+	{
+		"id": "http://zotero.org/groups/2711275/items/3JAA263U",
+		"type": "book",
+		"call-number": "GER 967 MAY",
+		"collection-title": "Systematisches Handbuch der deutschen Rechtswissenschaft 6. Abt., 1.-2. Bd.",
+		"edition": "1",
+		"language": "ger",
+		"note": "HOLLIS number: 990051838720203941",
+		"publisher": "Duncker und Humblot",
+		"publisher-place": "Leipzig",
+		"source": "hollis.harvard.edu",
+		"title": "Deutsches Verwaltungsrecht, Bd. 2",
+		"URL": "https://catalog.hathitrust.org/Record/100416998",
+		"author": [
+			{
+				"family": "Mayer",
+				"given": "Otto"
+			}
+		],
+		"accessed": {
+			"date-parts": [
+				[
+					"2024",
+					7,
+					16
+				]
+			]
+		},
+		"issued": {
+			"date-parts": [
+				[
+					"1896"
+				]
+			]
+		}
+	},
+	{
+		"id": "http://zotero.org/groups/2711275/items/8NBAQZPV",
+		"type": "article-journal",
+		"abstract": "Jherings Jahrbücher für die Dogmatik des bürgerlichen Rechts (Bd. 32 = N.F. 20 (1893))",
+		"container-title": "Jherings Jahrbücher für die Dogmatik des bürgerlichen Rechts",
+		"journalAbbreviation": "JherJb",
+		"language": "zxx",
+		"note": "volume: Bd. 32 = N.F. 20 (1893)",
+		"page": "323–469",
+		"title": "Beiträge zum Recht der revocatorischen Klage bei Familienfideikommissen und hochadligen Hausgütern",
+		"URL": "https://dlc.mpg.de/image/mpirg_escidoc_82366/325/LOG_0014/",
+		"volume": "32 = N.F. 20",
+		"author": [
+			{
+				"family": "Rosin",
+				"given": "Heinrich"
+			}
+		],
+		"accessed": {
+			"date-parts": [
+				[
+					"2025",
+					9,
+					1
+				]
+			]
+		},
+		"issued": {
+			"date-parts": [
+				[
+					"1893"
+				]
+			]
+		}
+	},
+	{
+		"id": "http://zotero.org/groups/2711275/items/IPI2IJPP",
+		"type": "book",
+		"ISBN": "978-0-486-43461-2",
+		"language": "eng",
+		"number-of-pages": "300",
+		"original-publisher": "J.M. Dent & Sons",
+		"original-publisher-place": "London/New York",
+		"publisher": "Dover Publications",
+		"publisher-place": "Mineola, N.Y.",
+		"source": "K10plus ISBN",
+		"title": "The Principles of Political Economy and Taxation",
+		"author": [
+			{
+				"family": "Ricardo",
+				"given": "David"
+			}
+		],
+		"issued": {
+			"date-parts": [
+				[
+					"2006"
+				]
+			]
+		},
+		"original-date": {
+			"date-parts": [
+				[
+					"1911"
+				]
+			]
+		}
+	},
+	{
+		"id": "http://zotero.org/groups/2711275/items/LTYSA7MJ",
+		"type": "article-journal",
+		"container-title": "The Yale Law Journal",
+		"DOI": "10.2307/797307",
+		"ISSN": "0044-0094",
+		"issue": "3",
+		"journalAbbreviation": "Yale L.J.",
+		"page": "613–702",
+		"publisher": "The Yale Law Journal Company, Inc.",
+		"source": "JSTOR",
+		"title": "\"The Foundation of Our 'Regulatory Takings' Jurisprudence\": The Myth and Meaning of Justice Holmes's Opinion in Pennsylvania Coal Co. v. Mahon",
+		"title-short": "\"The Foundation of Our 'Regulatory Takings' Jurisprudence\"",
+		"URL": "https://www.jstor.org/stable/797307",
+		"volume": "106",
+		"author": [
+			{
+				"family": "Brauneis",
+				"given": "Robert"
+			}
+		],
+		"accessed": {
+			"date-parts": [
+				[
+					"2026",
+					4,
+					18
+				]
+			]
+		},
+		"issued": {
+			"date-parts": [
+				[
+					"1996"
+				]
+			]
+		}
+	},
+	{
+		"id": "http://zotero.org/groups/2711275/items/U2ZQXTY6",
+		"type": "chapter",
+		"collection-number": "v.3",
+		"collection-title": "Recht und Politik. Beihefte",
+		"container-title": "100 Jahre Weimarer und Wiener Republik – Avantgarde der Pluralismustheorie",
+		"ISBN": "978-3-428-15613-9",
+		"language": "ger",
+		"page": "57–83",
+		"publisher": "Duncker & Humblot",
+		"publisher-place": "Berlin",
+		"source": "K10plus ISBN",
+		"title": "Die Weimarer Verfassung zwischen Überforderung und Herausforderung",
+		"editor": [
+			{
+				"family": "Gusy",
+				"given": "Christoph"
+			},
+			{
+				"family": "Ooyen",
+				"given": "Robert Chr.",
+				"dropping-particle": "van"
+			},
+			{
+				"family": "Wassermann",
+				"given": "Hendrik"
+			}
+		],
+		"author": [
+			{
+				"family": "Gusy",
+				"given": "Christoph"
+			}
+		],
+		"issued": {
+			"date-parts": [
+				[
+					"2018"
+				]
+			]
+		}
+	},
+	{
+		"id": "http://zotero.org/groups/2711275/items/QJVRHPTV",
+		"type": "chapter",
+		"container-title": "Staatsrechtslehrer des 20. Jahrhunderts. Deutschland–Österreich–Schweiz",
+		"edition": "2",
+		"ISBN": "978-3-11-054145-8",
+		"note": "container-title-short: Staatsrechtslehrer des 20. Jahrhunderts",
+		"page": "391–414",
+		"publisher": "De Gruyter",
+		"publisher-place": "Berlin/Boston",
+		"source": "Library of Congress ISBN",
+		"title": "Carl Schmitt (1888–1985)",
+		"editor": [
+			{
+				"family": "Häberle",
+				"given": "Peter"
+			},
+			{
+				"family": "Kilian",
+				"given": "Michael"
+			},
+			{
+				"family": "Wolff",
+				"given": "Heinrich Amadeus"
+			}
+		],
+		"author": [
+			{
+				"family": "Jestaedt",
+				"given": "Matthias"
+			}
+		],
+		"issued": {
+			"date-parts": [
+				[
+					"2018"
+				]
+			]
+		}
+	},
+	{
+		"id": "http://zotero.org/groups/2711275/items/GUTZGXRM",
+		"type": "chapter",
+		"container-title": "Readings in the Philosophy of Law",
+		"ISBN": "0-8153-3718-3",
+		"language": "eng",
+		"original-publisher-place": "Oxford",
+		"page": "557–597",
+		"publisher": "Garland Publishing, Inc.",
+		"publisher-place": "New York/London",
+		"source": "K10plus ISBN",
+		"title": "Ownership",
+		"editor": [
+			{
+				"family": "Coleman",
+				"given": "Jules L."
+			}
+		],
+		"author": [
+			{
+				"family": "Honoré",
+				"given": "A.M."
+			}
+		],
+		"issued": {
+			"date-parts": [
+				[
+					"1999"
+				]
+			]
+		},
+		"original-date": {
+			"date-parts": [
+				[
+					"1961"
+				]
+			]
+		}
+	},
+	{
+		"id": "http://zotero.org/groups/2711275/items/AUERACP2025",
+		"type": "article-journal",
+		"container-title": "Archiv für die civilistische Praxis",
+		"DOI": "10.1628/acp-2025-0003",
+		"journalAbbreviation": "AcP",
+		"page": "2-45",
+		"title": "Privatrecht und Grundrechte. Eine Neubetrachtung im Jubiläumsjahr",
+		"title-short": "Privatrecht und Grundrechte",
+		"volume": "225",
+		"author": [
+			{
+				"family": "Auer",
+				"given": "Marietta"
+			}
+		],
+		"issued": {
+			"date-parts": [
+				[
+					"2025"
+				]
+			]
+		}
+	}
+]

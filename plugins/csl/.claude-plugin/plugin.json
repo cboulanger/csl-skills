@@ -1,0 +1,14 @@
+{
+  "name": "csl",
+  "displayName": "CSL Styles for Zotero",
+  "version": "1.0.0",
+  "description": "Create, edit, validate and test Citation Style Language (CSL) styles for Zotero, with a bundled CSL 1.0.2 schema validator and a citeproc-js renderer.",
+  "author": {
+    "name": "Christian Boulanger",
+    "url": "https://github.com/cboulanger"
+  },
+  "homepage": "https://cboulanger.github.io/csl-skills/",
+  "repository": "https://github.com/cboulanger/csl-skills",
+  "license": "MIT",
+  "keywords": ["csl", "citation-style-language", "zotero", "citations", "bibliography", "citeproc"]
+}

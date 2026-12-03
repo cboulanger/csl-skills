@@ -1,0 +1,212 @@
+[
+  {
+    "id": "book-single",
+    "type": "book",
+    "title": "The Structure of Scientific Revolutions",
+    "title-short": "Structure",
+    "author": [{ "family": "Kuhn", "given": "Thomas S." }],
+    "edition": "4",
+    "publisher": "University of Chicago Press",
+    "publisher-place": "Chicago",
+    "issued": { "date-parts": [[2012]] },
+    "original-date": { "date-parts": [[1962]] },
+    "ISBN": "978-0-226-45811-3",
+    "number-of-pages": "264"
+  },
+  {
+    "id": "book-two-authors",
+    "type": "book",
+    "title": "Grundrechte. Staatsrecht II",
+    "title-short": "Grundrechte",
+    "author": [
+      { "family": "Kingreen", "given": "Thorsten" },
+      { "family": "Poscher", "given": "Ralf" }
+    ],
+    "edition": "39",
+    "publisher": "C.F. Müller",
+    "publisher-place": "Heidelberg",
+    "issued": { "date-parts": [[2023]] },
+    "language": "de-DE"
+  },
+  {
+    "id": "book-edited",
+    "type": "book",
+    "title": "The Oxford Handbook of Legal History",
+    "editor": [
+      { "family": "Dubber", "given": "Markus D." },
+      { "family": "Tomlins", "given": "Christopher" }
+    ],
+    "publisher": "Oxford University Press",
+    "publisher-place": "Oxford",
+    "issued": { "date-parts": [[2018]] },
+    "DOI": "10.1093/oxfordhb/9780198794356.001.0001"
+  },
+  {
+    "id": "book-multivolume",
+    "type": "book",
+    "title": "Geschichte des öffentlichen Rechts in Deutschland",
+    "volume-title": "Reichspublizistik und Policeywissenschaft 1600–1800",
+    "author": [{ "family": "Stolleis", "given": "Michael" }],
+    "volume": "1",
+    "number-of-volumes": "4",
+    "publisher": "C.H. Beck",
+    "publisher-place": "München",
+    "issued": { "date-parts": [[1988]] },
+    "language": "de-DE"
+  },
+  {
+    "id": "book-series",
+    "type": "book",
+    "title": "Rechtsgeschichte und Rechtstheorie",
+    "author": [{ "family": "Mustermann", "given": "Erika" }],
+    "collection-title": "Studien zur Rechtsgeschichte",
+    "collection-number": "12",
+    "publisher": "Mohr Siebeck",
+    "publisher-place": "Tübingen",
+    "issued": { "date-parts": [[2020]] },
+    "language": "de-DE"
+  },
+  {
+    "id": "chapter",
+    "type": "chapter",
+    "title": "Legal History as Legal Scholarship",
+    "author": [{ "family": "Whitman", "given": "James Q." }],
+    "container-title": "The Oxford Handbook of Legal History",
+    "editor": [
+      { "family": "Dubber", "given": "Markus D." },
+      { "family": "Tomlins", "given": "Christopher" }
+    ],
+    "page": "87-108",
+    "publisher": "Oxford University Press",
+    "publisher-place": "Oxford",
+    "issued": { "date-parts": [[2018]] },
+    "DOI": "10.1093/oxfordhb/9780198794356.013.5"
+  },
+  {
+    "id": "article-journal",
+    "type": "article-journal",
+    "title": "The Path of the Law",
+    "author": [{ "family": "Holmes", "given": "Oliver Wendell" }],
+    "container-title": "Harvard Law Review",
+    "container-title-short": "Harv. L. Rev.",
+    "volume": "10",
+    "issue": "8",
+    "page": "457-478",
+    "issued": { "date-parts": [[1897, 3, 25]] },
+    "DOI": "10.2307/1322028"
+  },
+  {
+    "id": "article-journal-many-authors",
+    "type": "article-journal",
+    "title": "Large Language Models and the Law: A Survey",
+    "author": [
+      { "family": "Smith", "given": "Jane" },
+      { "family": "Müller", "given": "Hans" },
+      { "family": "García", "given": "Lucía" },
+      { "family": "Chen", "given": "Wei" },
+      { "family": "Okafor", "given": "Ngozi" }
+    ],
+    "container-title": "Journal of Law and Technology",
+    "volume": "37",
+    "issue": "2",
+    "page": "101-158",
+    "issued": { "date-parts": [[2024, 6]] },
+    "URL": "https://example.org/jlt/37/2/101",
+    "accessed": { "date-parts": [[2025, 1, 15]] }
+  },
+  {
+    "id": "article-newspaper",
+    "type": "article-newspaper",
+    "title": "Court Rules on Data Protection",
+    "author": [{ "family": "Doe", "given": "John" }],
+    "container-title": "The Guardian",
+    "issued": { "date-parts": [[2023, 11, 2]] },
+    "page": "4",
+    "URL": "https://www.theguardian.com/example"
+  },
+  {
+    "id": "entry-encyclopedia",
+    "type": "entry-encyclopedia",
+    "title": "Rechtsquellen",
+    "author": [{ "family": "Vogenauer", "given": "Stefan" }],
+    "container-title": "Handwörterbuch zur deutschen Rechtsgeschichte",
+    "edition": "2",
+    "volume": "4",
+    "page": "1050-1061",
+    "issued": { "date-parts": [[2021]] },
+    "language": "de-DE"
+  },
+  {
+    "id": "thesis",
+    "type": "thesis",
+    "title": "Die Rezeption des Römischen Rechts im 19. Jahrhundert",
+    "author": [{ "family": "Beispiel", "given": "Max" }],
+    "genre": "Dissertation",
+    "publisher": "Universität Frankfurt am Main",
+    "publisher-place": "Frankfurt am Main",
+    "issued": { "date-parts": [[2019]] },
+    "language": "de-DE"
+  },
+  {
+    "id": "report",
+    "type": "report",
+    "title": "Annual Report on the Rule of Law",
+    "author": [{ "literal": "European Commission" }],
+    "number": "COM(2024) 800",
+    "publisher": "Publications Office of the European Union",
+    "publisher-place": "Luxembourg",
+    "issued": { "date-parts": [[2024, 7, 24]] }
+  },
+  {
+    "id": "webpage",
+    "type": "webpage",
+    "title": "Citation Style Language Specification 1.0.2",
+    "author": [{ "literal": "Citation Style Language Project" }],
+    "container-title": "citationstyles.org",
+    "URL": "https://docs.citationstyles.org/en/stable/specification.html",
+    "issued": { "date-parts": [[2020]] },
+    "accessed": { "date-parts": [[2025, 2, 1]] }
+  },
+  {
+    "id": "legal-case",
+    "type": "legal_case",
+    "title": "Lüth",
+    "authority": "BVerfG",
+    "genre": "Urteil",
+    "number": "1 BvR 400/51",
+    "container-title": "BVerfGE",
+    "volume": "7",
+    "page": "198",
+    "issued": { "date-parts": [[1958, 1, 15]] },
+    "language": "de-DE"
+  },
+  {
+    "id": "legislation",
+    "type": "legislation",
+    "title": "Bürgerliches Gesetzbuch",
+    "title-short": "BGB",
+    "container-title": "RGBl.",
+    "page": "195",
+    "issued": { "date-parts": [[1896, 8, 18]] },
+    "language": "de-DE"
+  },
+  {
+    "id": "same-author-same-year-a",
+    "type": "article-journal",
+    "title": "Comparative Law and Its Discontents",
+    "author": [{ "family": "Watson", "given": "Alan" }],
+    "container-title": "American Journal of Comparative Law",
+    "volume": "22",
+    "page": "1-20",
+    "issued": { "date-parts": [[1974]] }
+  },
+  {
+    "id": "same-author-same-year-b",
+    "type": "book",
+    "title": "Legal Transplants",
+    "author": [{ "family": "Watson", "given": "Alan" }],
+    "publisher": "Scottish Academic Press",
+    "publisher-place": "Edinburgh",
+    "issued": { "date-parts": [[1974]] }
+  }
+]
