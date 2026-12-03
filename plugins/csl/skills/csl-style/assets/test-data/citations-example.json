@@ -1,0 +1,11 @@
+[
+  { "items": [ { "id": "book-single", "locator": "23", "label": "page" } ] },
+  { "items": [ { "id": "book-single", "locator": "23", "label": "page" } ] },
+  { "items": [ { "id": "book-single", "locator": "45-47", "label": "page" } ] },
+  { "items": [ { "id": "article-journal", "locator": "460", "label": "page" }, { "id": "chapter", "prefix": "see also " } ] },
+  { "items": [ { "id": "legal-case", "locator": "205", "label": "page" } ] },
+  { "items": [ { "id": "legislation", "locator": "823", "label": "section" } ] },
+  { "items": [ { "id": "book-single", "locator": "100", "label": "page" } ] },
+  { "items": [ { "id": "same-author-same-year-a" }, { "id": "same-author-same-year-b" } ] },
+  { "items": [ { "id": "article-journal-many-authors", "locator": "120", "label": "page", "suffix": " (with further references)" } ] }
+]

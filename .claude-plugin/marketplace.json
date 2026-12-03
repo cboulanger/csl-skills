@@ -1,0 +1,17 @@
+{
+  "name": "csl-skills",
+  "description": "Claude Code plugins for creating Citation Style Language (CSL) styles for Zotero.",
+  "owner": {
+    "name": "Christian Boulanger",
+    "url": "https://github.com/cboulanger"
+  },
+  "plugins": [
+    {
+      "name": "csl",
+      "source": "./plugins/csl",
+      "description": "Create, edit, validate and test CSL citation styles for Zotero (footnote, author-date, numeric), with a bundled schema validator and citeproc-js renderer.",
+      "category": "productivity",
+      "tags": ["csl", "zotero", "citations", "bibliography", "academic-writing"]
+    }
+  ]
+}

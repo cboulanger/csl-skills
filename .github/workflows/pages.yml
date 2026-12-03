@@ -1,0 +1,53 @@
+name: Test and publish style archive
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: pages-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      - name: Bundled scripts are up to date with tools/src
+        run: |
+          npm run build:scripts
+          git diff --exit-code -- plugins/csl/skills/csl-style/scripts \
+            || { echo "::error::Run 'npm run build:scripts' and commit the result."; exit 1; }
+      - run: npm test
+      - name: Validate archived styles (schema issues are reported as warnings)
+        run: node plugins/csl/skills/csl-style/scripts/validate.cjs styles/*.csl --warn-only
+      - name: Build site
+        run: npm run build:site
+      - if: github.event_name != 'pull_request' && github.ref == 'refs/heads/main'
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: _site
+
+  deploy:
+    if: github.event_name != 'pull_request' && github.ref == 'refs/heads/main'
+    needs: build
+    runs-on: ubuntu-latest
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4

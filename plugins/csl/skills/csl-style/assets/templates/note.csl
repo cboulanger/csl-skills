@@ -1,0 +1,205 @@
+<?xml version="1.0" encoding="utf-8"?>
+<style xmlns="http://purl.org/net/xbiblio/csl" class="note" version="1.0" demote-non-dropping-particle="never" page-range-format="expanded" default-locale="de-DE">
+  <!-- TEMPLATE: footnote (note) style in the German legal tradition:
+       full citation on first mention, short form afterwards, "ebd." for ibid.
+       Replace every value marked TODO. -->
+  <info>
+    <title>TODO Style Title (Fußnoten)</title>
+    <id>https://cboulanger.github.io/csl-skills/styles/TODO-style-id</id>
+    <link href="https://cboulanger.github.io/csl-skills/styles/TODO-style-id" rel="self"/>
+    <author>
+      <name>TODO Author Name</name>
+    </author>
+    <category citation-format="note"/>
+    <category field="law"/>
+    <summary>TODO One-sentence description of the style and who uses it.</summary>
+    <updated>2025-01-01T00:00:00+00:00</updated>
+    <rights license="http://creativecommons.org/licenses/by-sa/3.0/">This work is licensed under a Creative Commons Attribution-ShareAlike 3.0 License</rights>
+  </info>
+  <locale xml:lang="de">
+    <terms>
+      <term name="editor" form="short">
+        <single>Hrsg.</single>
+        <multiple>Hrsg.</multiple>
+      </term>
+      <term name="ibid">ebd.</term>
+    </terms>
+  </locale>
+  <!-- ── Names ─────────────────────────────────────────────────────────── -->
+  <macro name="author-bib">
+    <names variable="author" font-style="italic">
+      <name name-as-sort-order="all" sort-separator=", " delimiter=" / " delimiter-precedes-last="always"/>
+      <label form="short" prefix=" (" suffix=")" font-style="normal"/>
+      <substitute>
+        <names variable="editor"/>
+      </substitute>
+    </names>
+  </macro>
+  <macro name="author-note">
+    <names variable="author" font-style="italic">
+      <name form="short" delimiter="/" et-al-min="4" et-al-use-first="1"/>
+      <substitute>
+        <names variable="editor">
+          <name form="short" delimiter="/" et-al-min="4" et-al-use-first="1"/>
+          <label form="short" prefix=" (" suffix=")" font-style="normal"/>
+        </names>
+      </substitute>
+    </names>
+  </macro>
+  <macro name="editor-in">
+    <names variable="editor">
+      <name form="short" delimiter="/" et-al-min="4" et-al-use-first="1"/>
+      <label form="short" prefix=" (" suffix=")"/>
+    </names>
+  </macro>
+  <!-- ── Titles, dates, locators ───────────────────────────────────────── -->
+  <macro name="title-short">
+    <text variable="title" form="short"/>
+  </macro>
+  <macro name="year">
+    <date variable="issued">
+      <date-part name="year"/>
+    </date>
+  </macro>
+  <macro name="edition-year">
+    <group delimiter=" ">
+      <choose>
+        <if is-numeric="edition">
+          <group delimiter=" ">
+            <number variable="edition" suffix="."/>
+            <text term="edition" form="short"/>
+          </group>
+        </if>
+        <else>
+          <text variable="edition"/>
+        </else>
+      </choose>
+      <text macro="year"/>
+    </group>
+  </macro>
+  <macro name="locator">
+    <group delimiter=" ">
+      <label variable="locator" form="symbol"/>
+      <text variable="locator"/>
+    </group>
+  </macro>
+  <!-- ── Full reference (first citation and bibliography) ──────────────── -->
+  <macro name="reference-body">
+    <choose>
+      <if type="article-journal article-magazine" match="any">
+        <group delimiter=" ">
+          <text variable="container-title" form="short"/>
+          <text variable="volume"/>
+          <choose>
+            <if variable="volume">
+              <text macro="year" prefix="(" suffix=")"/>
+            </if>
+            <else>
+              <text macro="year"/>
+            </else>
+          </choose>
+        </group>
+      </if>
+      <else-if type="chapter entry-encyclopedia paper-conference" match="any">
+        <group delimiter=" ">
+          <text term="in" suffix=":"/>
+          <group delimiter=", ">
+            <text macro="editor-in"/>
+            <text variable="container-title"/>
+            <text macro="edition-year"/>
+          </group>
+        </group>
+      </else-if>
+      <else-if type="legal_case">
+        <group delimiter=", ">
+          <group delimiter=" ">
+            <text variable="authority"/>
+            <date variable="issued" form="numeric"/>
+          </group>
+          <text variable="number"/>
+          <group delimiter=" ">
+            <text variable="container-title"/>
+            <text variable="volume"/>
+          </group>
+        </group>
+      </else-if>
+      <else>
+        <text macro="edition-year"/>
+      </else>
+    </choose>
+  </macro>
+  <!-- ── Citation (footnotes) ──────────────────────────────────────────── -->
+  <citation et-al-min="4" et-al-use-first="1" near-note-distance="5">
+    <layout suffix="." delimiter="; ">
+      <choose>
+        <if position="ibid-with-locator">
+          <group delimiter=", ">
+            <text term="ibid" text-case="capitalize-first"/>
+            <text macro="locator"/>
+          </group>
+        </if>
+        <else-if position="ibid">
+          <text term="ibid" text-case="capitalize-first"/>
+        </else-if>
+        <else-if position="subsequent">
+          <group delimiter=", ">
+            <text macro="author-note"/>
+            <text macro="title-short"/>
+            <text macro="locator"/>
+          </group>
+        </else-if>
+        <else>
+          <group delimiter=", ">
+            <text macro="author-note"/>
+            <text variable="title"/>
+            <text macro="reference-body"/>
+            <choose>
+              <if type="article-journal article-magazine chapter entry-encyclopedia paper-conference" match="any">
+                <group delimiter=" ">
+                  <text variable="page-first"/>
+                  <text macro="locator" prefix="(" suffix=")"/>
+                </group>
+              </if>
+              <else-if type="legal_case">
+                <group delimiter=" ">
+                  <text variable="page"/>
+                  <text macro="locator" prefix="(" suffix=")"/>
+                </group>
+              </else-if>
+              <else>
+                <text macro="locator"/>
+              </else>
+            </choose>
+          </group>
+        </else>
+      </choose>
+    </layout>
+  </citation>
+  <!-- ── Bibliography ──────────────────────────────────────────────────── -->
+  <bibliography hanging-indent="true" entry-spacing="1" subsequent-author-substitute="ders.">
+    <sort>
+      <key macro="author-bib"/>
+      <key macro="year"/>
+      <key variable="title"/>
+    </sort>
+    <layout suffix=".">
+      <group delimiter=", ">
+        <text macro="author-bib"/>
+        <text variable="title"/>
+        <text macro="reference-body"/>
+        <group delimiter=" ">
+          <label variable="page" form="short"/>
+          <text variable="page"/>
+        </group>
+        <text variable="DOI" prefix="https://doi.org/"/>
+      </group>
+      <group delimiter=" " prefix=" (" suffix=")">
+        <text value="zitiert als:"/>
+        <group delimiter=", ">
+          <text macro="author-note"/>
+          <text macro="title-short"/>
+        </group>
+      </group>
+    </layout>
+  </bibliography>
+</style>
